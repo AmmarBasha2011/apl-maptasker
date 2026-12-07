@@ -1,0 +1,20 @@
+{
+  "name": "maptasker",
+  "package": "maptasker",
+  "version": "1.0.0",
+  "title": "مكتبة maptasker — مكتبة maptasker للغة APL للغة APL",
+  "description": "مكتبة maptasker للغة APL. كلمات عربية للغة APL تلف حزمة maptasker.",
+  "entry": "maptasker_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "maptasker"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "maptasker"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-maptasker"
+}
