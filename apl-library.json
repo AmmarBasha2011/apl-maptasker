@@ -3,7 +3,7 @@
  "package": "maptasker",
  "version": "1.0.0",
  "title": "مكتبة maptasker للغة APL",
- "description": "مكتبة maptasker للغة APL. كلمات عربية للغة APL تلف حزمة maptasker.",
+ "description": "تحليل إعدادات تطبيق Tasker بأسماء عربية: جرد المخرجات وتقاريرها.",
  "entry": "maptasker_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
